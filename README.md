@@ -21,9 +21,11 @@ I work on enterprise AI systems, particularly in regulated environments. My work
 
 ## Background
 
-Founder of [Thoughtive](https://thoughtive.io). Previously Executive Director at Morgan Stanley, Account CTO and Global Technology Partner at Cognizant, and a consulting and technology executive at Wipro.
+Founder of [Thoughtive](https://thoughtive.io). Previously Executive Director at Morgan Stanley, Account CTO and Global Technology Partner at Cognizant, and Head of Life Sciences R&D Consulting at Wipro.
 
-I have led a $350 million consulting portfolio and global engineering organizations of more than 200 people. My industry experience includes financial services, insurance, life sciences, manufacturing, and consumer products.
+I have led technology and consulting portfolios of over $500 million and globally distributed organizations of up to 2,200 professionals. At Morgan Stanley, I led global platforms supporting a large investment management business and more than 25,000 users across sales, marketing, operations, compliance, and legal.
+
+My work combines enterprise-scale leadership with hands-on architecture and product development across AI and machine learning, regulated platforms, cloud-native systems, data and integration, and large-scale modernization. Industry experience includes financial services, insurance, life sciences, healthcare, manufacturing, telecom, energy, and consumer products.
 
 ## Public work
 
