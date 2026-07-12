@@ -25,11 +25,11 @@ Founder of [Thoughtive](https://thoughtive.io). Previously Executive Director at
 
 I have led technology and consulting portfolios of over $500 million and globally distributed organizations of up to 2,200 professionals. At Morgan Stanley, I led global platforms supporting a large investment management business and more than 25,000 users across sales, marketing, operations, compliance, and legal.
 
-My work combines enterprise-scale leadership with hands-on architecture and product development across AI and machine learning, regulated platforms, cloud-native systems, data and integration, and large-scale modernization. Industry experience includes financial services, insurance, life sciences, healthcare, manufacturing, telecom, energy, and consumer products.
+My work combines enterprise scale leadership with hands-on architecture and product development across AI and machine learning, regulated platforms, cloud native systems, data and integration, and large scale modernization. Industry experience includes financial services, insurance, life sciences, healthcare, manufacturing, telecom, energy, and consumer products.
 
 ## Public work
 
-Most of my current systems and client work remain private. I am preparing public reference work on regulated workflows, enterprise-agent governance, semantic architecture, and knowledge portability.
+Most of my current systems and client work remain private. I am preparing public reference work on regulated workflows, enterprise agent governance, semantic architectures, and knowledge portability.
 
 ## Links
 
