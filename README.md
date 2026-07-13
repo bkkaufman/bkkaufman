@@ -29,7 +29,15 @@ My work combines enterprise scale leadership with hands-on architecture and prod
 
 ## Public work
 
-Most of my current systems and client work remain private. I am preparing public reference work on regulated workflows, enterprise agent governance, semantic architectures, and knowledge portability.
+### [Enterprise AI Architecture Notes](https://github.com/bkkaufman/enterprise-ai-architecture-notes)
+
+Architecture notes and synthetic reference examples for governed enterprise agents, controlled execution, authority boundaries, human approval, and auditability.
+
+### [Enterprise Knowledge Portability](https://github.com/bkkaufman/enterprise-knowledge-portability)
+
+A vendor-neutral reference model for authoritative enterprise knowledge, including provenance, permissions, versioning, supersession, and conflict resolution across AI systems and agents.
+
+Most production systems and client work remain private.
 
 ## Links
 
