@@ -1,46 +1,63 @@
-# Brad Kaufman
+- # Brad Kaufman
 
-I work on enterprise AI systems, particularly in regulated environments. My work covers architecture, governance, operating models, and implementation, including the design and development of working software.
+  I work on advanced AI systems, with a focus on what it takes to move current models and agents from impressive prototypes into production. My work spans agent architecture, model selection and routing, evaluation, semantic and knowledge architecture, software design, integration, and the controls required when AI becomes part of real operating systems.
 
-## Current focus
+  A lot of my current work involves testing where model and agent capabilities are strong, where they break down, and how system architecture changes what is practical.
 
-- Enterprise agents and the systems required to govern them
-- Policies, permissions, provenance, human review, and auditability
-- Operational ontologies and semantic models for regulated workflows
-- AI-assisted application development with traceable architecture and controls
-- Knowledge portability across models, tools, and organizations
-- Modern banking and financial platform architecture
+  ## Current focus
 
-## Architecture themes
+  - AI agents for complex workflows, including tool use, coordination, human review, and exception handling
+  - Model selection, routing, specialist models, and cost/performance tradeoffs
+  - Production architecture for AI systems integrated with existing applications and data
+  - Semantic and knowledge architecture that keeps domain context usable across models and tools
+  - Evaluation, provenance, permissions, observability, and auditability where failures have real consequences
+  - AI assisted software development with explicit architecture, testing, and traceability
 
-- Governing agent behavior as systems increase in scale and autonomy
-- Separating domain semantics from application and workflow logic
-- Representing business objects, actions, policies, and decisions consistently across systems
-- Preserving evidence, lineage, and decision history in AI-enabled workflows
-- Moving structured knowledge between platforms without rebuilding its context each time
+  ## Architecture themes
 
-## Public work
+  - Designing agent systems with explicit software architecture rather than ad hoc prompt chains
+  - Choosing where models should reason, classify, rank, generate, or hand work to deterministic software
+  - Separating domain semantics from models, applications, and workflow implementations
+  - Preserving evidence, lineage, decisions, and failure paths across AI enabled workflows
+  - Making domain knowledge portable across models, tools, and platforms
+  - Managing coordination as agents and humans increasingly share complex work
 
-### [Enterprise AI Architecture Notes](https://github.com/bkkaufman/enterprise-ai-architecture-notes)
+  ## Writing and research
 
-Architecture notes and synthetic reference examples for governed enterprise agents, controlled execution, authority boundaries, human approval, and auditability.
+  I write at [bradkaufman.com](https://bradkaufman.com) about AI systems, agent architecture, model economics, software engineering, enterprise adoption, and how organizations change as AI makes execution cheaper.
 
-### [Enterprise Knowledge Portability](https://github.com/bkkaufman/enterprise-knowledge-portability)
+  The site is where I publish longer arguments, emerging technical ideas, and my perspective on where AI is going and what those changes mean in practice.
 
-A vendor-neutral reference model for authoritative enterprise knowledge, including provenance, permissions, versioning, supersession, and conflict resolution across AI systems and agents.
+  ## The Insight Collective
 
-Most production systems and client work remain private.
+  I'm also part of The Insight Collective, a group examining what happens when AI, technology, work, and organization collide.
 
-## Background
+  We are launching a podcast focused on the technical, organizational, and human consequences of putting AI into real operating environments.
 
-Founder of [Thoughtive](https://thoughtive.io). Previously Executive Director at Morgan Stanley, Account CTO and Global Technology Partner at Cognizant, and Head of Life Sciences R&D Consulting at Wipro.
+  [Watch The Insight Collective on YouTube](https://www.youtube.com/@TheInsightCollectiveAI)
 
-I have led technology and consulting portfolios of over $500 million and globally distributed organizations of up to 2,200 professionals. At Morgan Stanley, I led global platforms supporting a large investment management business and more than 25,000 users across sales, marketing, operations, compliance, and legal.
+  ## Public work
 
-My work combines enterprise scale leadership with hands-on architecture and product development across AI and machine learning, regulated platforms, cloud native systems, data and integration, and large scale modernization. Industry experience includes financial services, insurance, life sciences, healthcare, manufacturing, telecom, energy, and consumer products.
+  ### [Enterprise AI Architecture Notes](https://github.com/bkkaufman/enterprise-ai-architecture-notes)
 
-## Links
+  Architecture notes and synthetic reference examples for governed enterprise agents, controlled execution, authority boundaries, human approval, and auditability.
 
-- [bradkaufman.com](https://bradkaufman.com)
-- [Thoughtive](https://thoughtive.io)
-- [LinkedIn](https://www.linkedin.com/in/bradkaufman/)
+  ### [Enterprise Knowledge Portability](https://github.com/bkkaufman/enterprise-knowledge-portability)
+
+  A vendor-neutral reference model for authoritative enterprise knowledge, including provenance, permissions, versioning, supersession, and conflict resolution across AI systems and agents.
+
+  Most production systems and client work remain private.
+
+  ## Background
+
+  Founder of [Thoughtive](https://thoughtive.io). Previously Executive Director at Morgan Stanley, Account CTO and Global Technology Partner at Cognizant, and Head of Life Sciences R&D Consulting at Wipro.
+
+  I have led technology and consulting portfolios of over $500 million and globally distributed organizations of up to 2,200 professionals. At Morgan Stanley, I led global platforms supporting a large investment management business and more than 25,000 users across sales, marketing, operations, compliance, and legal.
+
+  My work combines enterprise scale leadership with hands-on architecture and product development across AI and machine learning, regulated platforms, cloud native systems, data and integration, and large scale modernization. Industry experience includes financial services, insurance, life sciences, healthcare, manufacturing, telecom, energy, and consumer products.
+
+  ## Links
+
+  - [bradkaufman.com](https://bradkaufman.com)
+  - [Thoughtive](https://thoughtive.io)
+  - [LinkedIn](https://www.linkedin.com/in/bradkaufman/)
