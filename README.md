@@ -30,7 +30,7 @@ The site is where I publish longer arguments, emerging technical ideas, and my p
 
 ## The Insight Collective
 
-I'm also part of The Insight Collective, a group examining what happens when AI, technology, work, and organization collide.
+I'm also part of [The Insight Collective](https://insightcollectivegroup.com/), a group examining what happens when AI, technology, work, and organization collide.
 
 We are launching a podcast focused on the technical, organizational, and human consequences of putting AI into real operating environments.
 
@@ -60,4 +60,5 @@ My work combines enterprise scale leadership with hands-on architecture and prod
 
 - [bradkaufman.com](https://bradkaufman.com)
 - [Thoughtive](https://thoughtive.io)
+- [The Insight Collective](https://insightcollectivegroup.com/)
 - [LinkedIn](https://www.linkedin.com/in/bradkaufman/)
