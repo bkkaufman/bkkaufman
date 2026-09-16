@@ -28,13 +28,13 @@ I write at [bradkaufman.com](https://bradkaufman.com) about AI systems, agent ar
 
 The site is where I publish longer arguments, emerging technical ideas, and my perspective on where AI is going and what those changes mean in practice.
 
-## The Insight Collective
+## The Intelligence Coalition
 
-I'm also part of [The Insight Collective](https://insightcollectivegroup.com/), a group examining what happens when AI, technology, work, and organization collide.
+I'm also part of [The Intelligence Coalition](https://intelligencecoalition.com/), a group examining what happens when AI, technology, work, and organization collide.
 
-We are launching a podcast focused on the technical, organizational, and human consequences of putting AI into real operating environments.
+We launched a podcast focused on the technical, organizational, and human consequences of putting AI into real operating environments.
 
-[Watch The Insight Collective on YouTube](https://www.youtube.com/@TheInsightCollectiveAI)
+[Watch The Intelligence Coalition on YouTube](https://www.youtube.com/@TheInsightCollectiveAI)
 
 ## Public work
 
@@ -60,5 +60,5 @@ My work combines enterprise scale leadership with hands-on architecture and prod
 
 - [bradkaufman.com](https://bradkaufman.com)
 - [Thoughtive](https://thoughtive.io)
-- [The Insight Collective](https://insightcollectivegroup.com/)
+- [The Intelligence Coalition](https://intelligencecoalition.com/)
 - [LinkedIn](https://www.linkedin.com/in/bradkaufman/)
