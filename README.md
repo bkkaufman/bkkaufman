@@ -34,7 +34,7 @@ I'm also part of [The Intelligence Coalition](https://intelligencecoalition.com/
 
 We launched a podcast focused on the technical, organizational, and human consequences of putting AI into real operating environments.
 
-[Watch The Intelligence Coalition on YouTube](https://www.youtube.com/@TheInsightCollectiveAI)
+[Watch The Intelligence Coalition on YouTube](https://www.youtube.com/@TheIntelligenceCoalition)
 
 ## Public work
 
