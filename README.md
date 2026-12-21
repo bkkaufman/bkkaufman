@@ -2,7 +2,7 @@
 
 I work on advanced AI systems, with a focus on what it takes to move current models and agents from impressive prototypes into production. My work spans agent architecture, model selection and routing, evaluation, semantic and knowledge architecture, software design, integration, and the controls required when AI becomes part of real operating systems.
 
-A lot of my current work involves testing where model and agent capabilities are strong, where they break down, and how system architecture changes what is practical.
+A lot of my current work involves testing where model and agent capabilities are strong, where they break down, and how system architecture and the harness change what is practical.
 
 ## Current focus
 
@@ -12,6 +12,7 @@ A lot of my current work involves testing where model and agent capabilities are
 - Semantic and knowledge architecture that keeps domain context usable across models and tools
 - Evaluation, provenance, permissions, observability, and auditability where failures have real consequences
 - AI assisted software development with explicit architecture, testing, and traceability
+- Cybersecurity strategy and vulnerability remediation, including AI-assisted code review and regression testing
 
 ## Architecture themes
 
@@ -28,9 +29,14 @@ I write at [bradkaufman.com](https://bradkaufman.com) about AI systems, agent ar
 
 The site is where I publish longer arguments, emerging technical ideas, and my perspective on where AI is going and what those changes mean in practice.
 
+- [Tribal Knowledge Is Coming for Your AI Agents](https://bradkaufman.com/writing/ai-tribal-knowledge)
+- [As AI Gets Cheaper, the Harness Matters More](https://bradkaufman.com/writing/not-every-ai-task-needs-a-frontier-model)
+- [The business cost of a delayed security fix](https://bradkaufman.com/writing/delayed-security-fix)
+- [We’re Scaling Development Teams Wrong. AI Coding Proves It.](https://bradkaufman.substack.com/p/were-scaling-development-teams-wrong)
+
 ## The Intelligence Coalition
 
-I'm also part of [The Intelligence Coalition](https://intelligencecoalition.com/), a group examining what happens when AI, technology, work, and organization collide.
+I cofounded [The Intelligence Coalition](https://intelligencecoalition.com/) with Tom Rieger and Jason Greer. We examine how technology, incentives, authority, and working conditions shape and drive the decisions people make when they use AI.
 
 We launched a podcast focused on the technical, organizational, and human consequences of putting AI into real operating environments.
 
@@ -50,15 +56,19 @@ Most production systems and client work remain private.
 
 ## Background
 
-Founder of [Thoughtive](https://thoughtive.io). Previously Executive Director at Morgan Stanley, Account CTO and Global Technology Partner at Cognizant, and Head of Life Sciences R&D Consulting at Wipro.
+Founder of Thoughtive. Previously Executive Director at Morgan Stanley, Account CTO and Global Technology Partner at Cognizant, and Head of Life Sciences R&D Consulting at Wipro.
 
-I have led technology and consulting portfolios of over $500 million and globally distributed organizations of up to 2,200 professionals. At Morgan Stanley, I led global platforms supporting a large investment management business and more than 25,000 users across sales, marketing, operations, compliance, and legal.
+My background is in applied mathematics and computational quantum chemistry. My research interests include representation learning, neural network architectures, and AI for scientific discovery.
 
-My work combines enterprise scale leadership with hands-on architecture and product development across AI and machine learning, regulated platforms, cloud native systems, data and integration, and large scale modernization. Industry experience includes financial services, insurance, life sciences, healthcare, manufacturing, telecom, energy, and consumer products.
+I have led large technology and consulting portfolios and globally distributed organizations of up to 2,200 professionals. At Morgan Stanley, I led global platforms supporting a large investment management business and more than 25,000 users across sales, marketing, operations, compliance, and legal.
+
+My work combines enterprise-scale leadership with hands-on architecture and product development across AI and machine learning, regulated platforms, cloud native systems, data and integration, and large scale modernization.
+
+I’ve worked extensively in life sciences, healthcare, financial services, and insurance. Other industry experience includes manufacturing, telecom, energy, and consumer products.
 
 ## Links
 
-- [bradkaufman.com](https://bradkaufman.com)
-- [Thoughtive](https://thoughtive.io)
+- [bradkaufman.com](https://bradkaufman.com/)
+- [Thoughtive](https://thoughtive.io/)
 - [The Intelligence Coalition](https://intelligencecoalition.com/)
 - [LinkedIn](https://www.linkedin.com/in/bradkaufman/)
